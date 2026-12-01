@@ -1,98 +1,127 @@
-# WORKBENCH v6.3
+# Workbench v6.5 🛠️
 
-**All-in-One Productivity, Scientific & Utility Web Suite**  
-*Created by QuantumVexor1 (2026) · Bilingual Interface (EN / DE)*
+A feature-rich, high-performance client-side productivity and developer workspace built with Tailwind CSS. Workbench brings together essential calculators, utility tools, chemistry and physics solvers, financial tracking, and document management into a single, lightning-fast web application.
 
-Workbench v6.3 is a comprehensive, browser-based multi-tool workspace designed to bring productivity, financial tracking, scientific calculations, developer utilities, and unit conversions together in one clean, unified dashboard.
-
----
-
-## Key Features & Modules
-
-### Productivity & Organization
-* **Home Dashboard:** Centralized overview displaying real-time world clocks (15+ major cities & UTC), quick-access calculators, active tasks, upcoming events, and current financial balance.
-* **Calendar:** Manage dated events with optional times and descriptions. Supports `.ics` file import and export.
-* **Task Management:** Create prioritized to-do lists (`Low`, `Medium`, `High`) with live progress and completion rate tracking.
-* **Time Management:** High-precision stopwatch, customizable countdown timer (with optional audio alerts and desktop notifications), timezone difference finder, and duration calculator.
-* **Data Table:** Editable spreadsheet-style rows and columns with cell formatting (`B`, `I`, `U`, colors) and `.csv` import/export.
-* **Text Editor:** Rich-text editor featuring word count, custom font sizes, text styling, and `.txt` / `.docx` import and export.
-
-### Science & Mathematics
-* **Calculator & Equation Solver:** Basic arithmetic, scientific functions (`sin`, `cos`, `tan`, `log`, `√x`, `xⁿ`, `eˣ`), and a linear/quadratic equation solver ($ax^2 + bx + c = 0$) supporting complex roots.
-* **Physics Suite:** Dimensional physical calculator allowing up to five quantities with automatic unit combination, a built-in formula collection, and dedicated mini-calculators for Kinematics, Ohm's Law, Density, and Wave properties.
-* **Chemistry Suite:** Interactive 118-element Periodic Table with family filtering, alongside calculators for Molar Mass, Amount of Substance ($n$), Mass Concentration ($c_m$), and Density ($\rho$).
-* **Universal Converter:** Instant conversion across **38+ categories**, including Length, Mass, Volume, Temperature, Data Units/Rates, Pressure, Energy, Power, Electromagnetism, Viscosity, Thermal Conductivity, and approximate international Shoe Sizes.
-
-### Finance & Data
-* **Finance Tracker:** Log income and expenses across 10 major currencies (`EUR`, `USD`, `JPY`, `GBP`, `CNY`, `INR`, `CAD`, `AUD`, `CHF`, `KRW`) with an integrated overview, Compound Interest Calculator, and Loan Monthly Payment Calculator.
-* **PDF Toolbox:** Upload PDFs or capture pages directly via webcam, annotate with customizable brushes and colors, and export as `PDF`, `PNG`, `JPG`, or `WebP`.
-
-### Developer, Design & Security Tools
-* **Colors:** Full color inspector (`HEX`, `RGB`, `HSL`, `CMYK`, `HSV`), relative luminance & WCAG contrast checker, 5-color palette generator, and linear gradient builder.
-* **HTML Viewer:** Live HTML rendering previewer with responsive viewport presets (`Mobile`, `Tablet`, `Desktop`).
-* **QR Code Tool:** Generate custom downloadable QR codes from text/URLs or scan existing codes via camera/image upload with local scan history.
-* **Password Generator:** Cryptographically customizable password creator (length, numbers, symbols, uppercase) with local generation history.
-* **Randomizer:** Interactive coin flip with head/tails statistics and a comma-separated list random picker.
+🌐 **Live Demo:** [https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)
 
 ---
 
-## Data Management & Privacy
-* **Local-First Architecture:** Workspace data is stored locally in your browser.
-* **Backup & Restore:** Full workspace export and import functionality, plus granular selective data deletion by category.
-* **Bilingual Support:** Instant UI switching between **English (EN)** and **German (DE)**.
+## ✨ Key Features
+
+### 🧮 Calculators & Converters
+* **Universal Converter:** Effortlessly convert units across length, weight, volume, speed, temperature, data units, pressure, energy, power, torque, and more.
+* **Basic & Scientific Calculators:** Standard arithmetic alongside advanced scientific functions (trigonometry, logarithms, exponents).
+* **Physical Calculator:** Combine up to five physical quantities with selectable operators and unit dimensional checks.
+* **Financial Tools:** Compound interest calculator, loan payment calculator, and interactive transaction expense/income tracker with live chart visualization.
+
+### 🧪 Chemistry & Physics
+* **Interactive Periodic Table:** Search 118 elements by symbol, name, or atomic number with detailed properties.
+* **Chemistry Solvers:** Molar mass calculator (supports complex formulas like $Ca(OH)_2$), amount of substance, mass concentration, and density calculators.
+* **Physics Mini-Calculators:** Kinematics, Ohm’s law, density, and wave speed calculators, complemented by an extensive math/physics formula collection.
+
+### 📝 Productivity & Utilities
+* **Text & Document Editor:** Rich-text editing with custom font sizes, text colors, word counting, and seamless import/export for `.txt`, `.docx`, and PDF.
+* **Data Table (Spreadsheet):** Editable rows and columns with cell styling, color coding, and CSV import/export.
+* **Calendar & Tasks:** Full monthly calendar grid with ICS file import/export support, coupled with an advanced task/to-do manager.
+* **Time Management:** Precision stopwatch, countdown timer with audio alerts and PC notifications, timezone comparison tool, and duration calculator.
+* **Security & Tools:** Secure password generator with local history, QR code scanner & generator, color picker, palette & gradient generator, contrast checker, and HTML live viewer.
 
 ---
 
-## Repository
-GitHub: [QuantumVexor1/Workbench](https://github.com)
+## 🚀 Installation & Usage
 
----
----
+Workbench v6.5 is a pure client-side web application requiring **no complex backend installation, databases, or server configuration**. 
 
-# WORKBENCH v6.3 (Deutsch)
+### Option 1: Use Online (Recommended)
+Access the latest stable version instantly in your web browser:
+👉 **[https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)**
 
-**All-in-One Produktivitäts-, Wissenschafts- & Utility-Suite**  
-*Entwickelt von QuantumVexor1 (2026) · Zweisprachige Oberfläche (EN / DE)*
+### Option 2: Run Locally
+To run or modify Workbench locally on your machine:
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/QuantumVexor1/Workbench.git](https://github.com/QuantumVexor1/Workbench.git)
 
-Workbench v6.3 ist ein umfassender, browserbasierter Multi-Tool-Arbeitsbereich, der Produktivität, Finanzverwaltung, wissenschaftliche Berechnungen, Entwickler-Tools und Einheitenumrechnungen in einem übersichtlichen Dashboard vereint.
+    Navigate to the project directory:
+    Bash
 
----
+    cd Workbench
 
-## Hauptfunktionen & Module
+    Open v6.5-Bigger_New_Functions.html (or your main HTML entry point) directly in any modern web browser. Alternatively, serve it via a local development server (e.g., Live Server in VS Code).
 
-### Produktivität & Organisation
-* **Home-Dashboard:** Zentrale Übersicht mit Weltzeituhren (über 15 Zeitzonen & UTC), Schnellzugriff auf Rechner, aktuelle Aufgaben, anstehende Termine und Finanzsaldo.
-* **Kalender (Calendar):** Verwaltung von Terminen mit Uhrzeit und Beschreibung inklusive `.ics`-Import und -Export.
-* **Aufgabenverwaltung (Tasks):** Priorisierte To-Do-Listen (`Niedrig`, `Mittel`, `Hoch`) mit Live-Fortschrittsanzeige und Abschlussquote.
-* **Zeitmanagement (Time Mgmt):** Präzise Stoppuhr, Countdown-Timer (optional mit Sound- und PC-Benachrichtigungen), Zeitzonen-Vergleich und Zeitspannen-Rechner.
-* **Datentabelle (Table):** Editierbare Tabellen mit Zeilen-/Spaltenverwaltung, Textformatierung (`B`, `I`, `U`, Farben) sowie `.csv`-Import und -Export.
-* **Texteditor (Text Editor):** Rich-Text-Editor mit Wortzähler, benutzerdefinierten Schriftgrößen, Textformatierung sowie Import/Export für `.txt` und `.docx`.
+💾 Data Privacy & Backup
 
-### Wissenschaft & Mathematik
-* **Rechner & Gleichungslöser:** Standard- und wissenschaftlicher Taschenrechner (`sin`, `cos`, `tan`, `log`, `√x`, `xⁿ`, `eˣ`) sowie ein Löser für lineare und quadratische Gleichungen ($ax^2 + bx + c = 0$) inklusive komplexer Lösungen.
-* **Physik-Suite:** Dimensionsbehafteter Physikrechner für bis zu fünf Größen mit automatischer Einheitenverknüpfung, integrierter Formelsammlung sowie Mini-Rechnern für Kinematik, Ohmsches Gesetz, Dichte und Wellenlehre.
-* **Chemie-Suite:** Interaktives Periodensystem (118 Elemente mit Gruppenfilter) sowie Rechner für Molare Masse, Stoffmenge ($n$), Massenkonzentration ($c_m$) und Dichte ($\rho$).
-* **Universal-Umrechner:** Sofortige Umrechnung in **über 38 Kategorien**, darunter Länge, Masse, Volumen, Temperatur, Datenmengen/-raten, Druck, Energie, Leistung, Elektromagnetismus, Viskosität, Wärmeleitfähigkeit und internationale Schuhgrößen.
+All user data (tasks, finance records, table structures, notes, and preferences) is stored locally in your browser using localStorage. You can easily export or import all workspace data as a JSON backup via the sidebar action buttons.
+📄 License
 
-### Finanzen & Dokumente
-* **Finanztracker (Finance):** Einnahmen- und Ausgabenverwaltung in 10 Währungen (`EUR`, `USD`, `JPY`, `GBP`, `CNY`, `INR`, `CAD`, `AUD`, `CHF`, `KRW`) inklusive Zinseszins- und Kreditrechner.
-* **PDF-Toolbox:** PDF-Dateien öffnen oder Dokumente direkt per Kamera scannen, mit Zeichenwerkzeugen annotieren und als `PDF`, `PNG`, `JPG` oder `WebP` exportieren.
+Distributed under the MIT License. See LICENSE for more information.
 
-### Entwickler-, Design- & Sicherheits-Tools
-* **Farben (Colors):** Farbwähler mit Konvertierung (`HEX`, `RGB`, `HSL`, `CMYK`, `HSV`), Kontrast- und Luminanz-Prüfer, 5-Farben-Palettengenerator und Verlaufs-Editor.
-* **HTML-Viewer:** Live-Vorschau für HTML-Code mit Ansichts-Presets für `Mobile`, `Tablet` und `Desktop`.
-* **QR-Code-Tool:** Erstellen und Herunterladen eigener QR-Codes sowie Scannen per Webcam oder Bildupload inklusive lokalem Verlauf.
-* **Passwort-Generator:** Anpassbarer Generator für sichere Passwörter (Länge, Zahlen, Sonderzeichen, Großbuchstaben) mit lokaler Historie.
-* **Zufallsgenerator (Random):** Münzwurf mit Statistik-Zähler sowie Zufallsauswahl aus kommagetrennten Listen.
+Created by QuantumVexor1 (2026)
+With AI
+
 
 ---
 
-## Datenverwaltung & Datenschutz
-* **Lokale Datenspeicherung:** Alle Arbeitsbereichsdaten werden lokal im Browser gespeichert.
-* **Backup & Wiederherstellung:** Vollständiger Export und Import des Workspaces sowie gezieltes Löschen einzelner Datenkategorien.
-* **Zweisprachigkeit:** Direkter Wechsel der Benutzeroberfläche zwischen **Englisch (EN)** und **Deutsch (DE)**.
+## German Version
+
+```markdown
+# Workbench v6.5 🛠️
+
+Eine funktionsreiche, performante Client-Seite-Produktivitäts- und Entwicklungsumgebung, entwickelt mit Tailwind CSS. Workbench vereint essenzielle Rechner, Werkzeuge, Chemie- und Physik-Löser, Finanzmanagement und Dokumentenbearbeitung in einer blitzschnellen Webanwendung.
+
+🌐 **Live-Demo:** [https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)
 
 ---
 
-## Repository
-GitHub: [QuantumVexor1/Workbench](https://github.com)
+## ✨ Hauptfunktionen
+
+### 🧮 Rechner & Umrechner
+* **Universal-Umrechner:** Konvertiere Einheiten für Länge, Masse, Volumen, Geschwindigkeit, Temperatur, Dateneinheiten, Druck, Energie, Leistung, Drehmoment u.v.m.
+* **Einfacher & Wissenschaftlicher Rechner:** Grundrechenarten kombiniert mit fortgeschrittenen mathematischen Funktionen.
+* **Physikalischer Rechner:** Verknüpfe bis zu fünf physikalische Größen mit wählbaren Rechenoperationen und Einheitenprüfung.
+* **Finanzwerkzeuge:** Zinseszins- und Kreditrechner sowie ein interaktiver Einnahmen-/Ausgaben-Tracker mit Chart-Visualisierung.
+
+### 🧪 Chemie & Physik
+* **Interaktives Periodensystem:** Durchsuche alle 118 Elemente nach Symbol, Name oder Ordnungszahl mit Detailansichten.
+* **Chemie-Rechner:** Molmassen-Rechner (unterstützt komplexe Formeln wie $Ca(OH)_2$), Stoffmengen-, Massenkonzentrations- und Dichterechner.
+* **Physik-Schnellrechner:** Kinematik, Ohmsches Gesetz, Dichte- und Wellenrechner sowie eine umfangreiche Formelsammlung.
+
+### 📝 Produktivität & Werkzeuge
+* **Text- & Dokumenteditor:** Formatierter Text mit anpassbaren Schriftgrößen, Textfarben, Wortzählung sowie Im- und Export für `.txt`, `.docx` und PDF.
+* **Datentabelle (Tabellenkalkulation):** Bearbeitbare Zeilen und Spalten mit Zellformatierung, Farbcodierung und CSV-Import/Export.
+* **Kalender & Aufgaben:** Monatskalender mit ICS-Import/Export sowie eine erweiterte Aufgaben- und To-Do-Verwaltung.
+* **Zeitmanagement:** Präzise Stoppuhr, Countdown-Timer mit Ton und Benachrichtigungen, Zeitzonenvergleich und Dauerrechner.
+* **Sicherheit & Extras:** Sicherer Passwortgenerator mit Verlauf, QR-Code-Scanner & -Generator, Farbwähler, Farbpaletten- & Gradienten-Generator, Kontrastprüfung und HTML-Live-Viewer.
+
+---
+
+## 🚀 Installation & Nutzung
+
+Workbench v6.5 ist eine reine Client-Webanwendung und erfordert **keine komplexe Backend-Installation, Datenbanken oder Serverkonfiguration**.
+
+### Option 1: Online nutzen (Empfohlen)
+Öffne die stabile Version direkt im Browser:
+👉 **[https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)**
+
+### Option 2: Lokal ausführen
+Um Workbench lokal auf deinem Computer zu nutzen oder anzupassen:
+1. Klone das Repository:
+   ```bash
+   git clone [https://github.com/QuantumVexor1/Workbench.git](https://github.com/QuantumVexor1/Workbench.git)
+
+    Wechsle in das Projektverzeichnis:
+    Bash
+
+    cd Workbench
+
+    Öffne die HTML-Datei (v6.5-Bigger_New_Functions.html) direkt in einem modernen Webbrowser oder nutze einen lokalen Entwicklungsserver (z. B. Live Server in VS Code).
+
+💾 Datenschutz & Backup
+
+Alle Benutzerdaten (Aufgaben, Finanzdaten, Tabellen, Notizen und Einstellungen) werden lokal im Browser über localStorage gespeichert. Über die Export- und Import-Schaltflächen in der Seitenleiste lassen sich alle Daten jederzeit als JSON-Backup sichern.
+📄 Lizenz
+
+Lizenziert unter der MIT-Lizenz. Weitere Informationen findest du in der LICENSE-Datei.
+
+Erstellt von QuantumVexor1 (2026)
+Mit KI
