@@ -62,46 +62,66 @@ With AI
 
 ---
 
-## German Version
+### Deutsche Version
 
 ```markdown
 # Workbench v6.5 🛠️
 
-Eine funktionsreiche, performante Client-Seite-Produktivitäts- und Entwicklungsumgebung, entwickelt mit Tailwind CSS. Workbench vereint essenzielle Rechner, Werkzeuge, Chemie- und Physik-Löser, Finanzmanagement und Dokumentenbearbeitung in einer blitzschnellen Webanwendung.
+Eine funktionsreiche, clientseitige Produktivitäts- und
+Entwicklungsumgebung auf Basis von Tailwind CSS. Workbench vereint
+wichtige Rechner, Werkzeuge, Chemie- und Physik-Löser, Finanzverwaltung
+und Dokumentenbearbeitung in einer schnellen Webanwendung.
 
-🌐 **Live-Demo:** [https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)
+🌐 **Live-Demo:**
+[https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)
 
 ---
 
 ## ✨ Hauptfunktionen
 
 ### 🧮 Rechner & Umrechner
-* **Universal-Umrechner:** Konvertiere Einheiten für Länge, Masse, Volumen, Geschwindigkeit, Temperatur, Dateneinheiten, Druck, Energie, Leistung, Drehmoment u.v.m.
-* **Einfacher & Wissenschaftlicher Rechner:** Grundrechenarten kombiniert mit fortgeschrittenen mathematischen Funktionen.
-* **Physikalischer Rechner:** Verknüpfe bis zu fünf physikalische Größen mit wählbaren Rechenoperationen und Einheitenprüfung.
-* **Finanzwerkzeuge:** Zinseszins- und Kreditrechner sowie ein interaktiver Einnahmen-/Ausgaben-Tracker mit Chart-Visualisierung.
+* **Universal-Umrechner:** Konvertiere Einheiten für Länge, Masse,
+  Volumen, Geschwindigkeit, Temperatur, Daten, Druck, Energie, Leistung,
+  Drehmoment u. v. m.
+* **Einfacher & Wissenschaftlicher Rechner:** Grundrechenarten kombiniert
+  mit fortgeschrittenen mathematischen Funktionen.
+* **Physikalischer Rechner:** Verknüpfe bis zu fünf physikalische Größen
+  mit wählbaren Rechenzeichen und automatischer Einheitenprüfung.
+* **Finanzwerkzeuge:** Zinseszins- und Kreditrechner sowie ein
+  interaktiver Einnahmen-/Ausgaben-Tracker mit Diagramm-Ansicht.
 
 ### 🧪 Chemie & Physik
-* **Interaktives Periodensystem:** Durchsuche alle 118 Elemente nach Symbol, Name oder Ordnungszahl mit Detailansichten.
-* **Chemie-Rechner:** Molmassen-Rechner (unterstützt komplexe Formeln wie $Ca(OH)_2$), Stoffmengen-, Massenkonzentrations- und Dichterechner.
-* **Physik-Schnellrechner:** Kinematik, Ohmsches Gesetz, Dichte- und Wellenrechner sowie eine umfangreiche Formelsammlung.
+* **Interaktives Periodensystem:** Durchsuche alle 118 Elemente nach
+  Symbol, Name oder Ordnungszahl inklusive Detailansicht.
+* **Chemie-Rechner:** Molmassen-Rechner (unterstützt komplexe Formeln
+  wie Ca(OH)2), Stoffmengen-, Konzentrations- und Dichterechner.
+* **Physik-Schnellrechner:** Kinematik, Ohmsches Gesetz, Dichte- und
+  Wellenrechner sowie eine umfangreiche Formelsammlung.
 
 ### 📝 Produktivität & Werkzeuge
-* **Text- & Dokumenteditor:** Formatierter Text mit anpassbaren Schriftgrößen, Textfarben, Wortzählung sowie Im- und Export für `.txt`, `.docx` und PDF.
-* **Datentabelle (Tabellenkalkulation):** Bearbeitbare Zeilen und Spalten mit Zellformatierung, Farbcodierung und CSV-Import/Export.
-* **Kalender & Aufgaben:** Monatskalender mit ICS-Import/Export sowie eine erweiterte Aufgaben- und To-Do-Verwaltung.
-* **Zeitmanagement:** Präzise Stoppuhr, Countdown-Timer mit Ton und Benachrichtigungen, Zeitzonenvergleich und Dauerrechner.
-* **Sicherheit & Extras:** Sicherer Passwortgenerator mit Verlauf, QR-Code-Scanner & -Generator, Farbwähler, Farbpaletten- & Gradienten-Generator, Kontrastprüfung und HTML-Live-Viewer.
+* **Text- & Dokumenteditor:** Formatierter Text mit anpassbaren
+  Schriftgrößen, Textfarben, Wortzähler sowie Im- und Export für `.txt`,
+  `.docx` und PDF.
+* **Datentabelle (Tabellenkalkulation):** Bearbeitbare Zeilen und
+  Spalten mit Zellformatierung, Farbcodierung und CSV-Import/Export.
+* **Kalender & Aufgaben:** Monatskalender mit `.ics`-Import/Export sowie
+  eine erweiterte Aufgaben- und To-Do-Verwaltung.
+* **Zeitmanagement:** Präzise Stoppuhr, Countdown-Timer mit Ton und
+  Benachrichtigungen, Zeitzonenvergleich und Dauerrechner.
+* **Sicherheit & Extras:** Passwortgenerator mit lokalem Verlauf,
+  QR-Code-Scanner & -Generator, Farbwähler, Paletten- &
+  Gradienten-Generator, Kontrastprüfung und HTML-Live-Viewer.
 
 ---
 
 ## 🚀 Installation & Nutzung
 
-Workbench v6.5 ist eine reine Client-Webanwendung und erfordert **keine komplexe Backend-Installation, Datenbanken oder Serverkonfiguration**.
+Workbench v6.5 ist eine reine Client-Webanwendung und erfordert **keine
+Backend-Installation, Datenbanken oder Serverkonfiguration**.
 
 ### Option 1: Online nutzen (Empfohlen)
-Öffne die stabile Version direkt im Browser:
-👉 **[https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)**
+Öffne die aktuelle Version direkt im Browser:
+👉 [https://quantumvexor1.github.io/Workbench/](https://quantumvexor1.github.io/Workbench/)
 
 ### Option 2: Lokal ausführen
 Um Workbench lokal auf deinem Computer zu nutzen oder anzupassen:
@@ -114,14 +134,18 @@ Um Workbench lokal auf deinem Computer zu nutzen oder anzupassen:
 
     cd Workbench
 
-    Öffne die HTML-Datei (v6.5-Bigger_New_Functions.html) direkt in einem modernen Webbrowser oder nutze einen lokalen Entwicklungsserver (z. B. Live Server in VS Code).
+    Öffne v6.5-Bigger_New_Functions.html direkt in einem modernen
+    Browser oder nutze einen lokalen Entwicklungsserver (z. B. Live Server).
 
 💾 Datenschutz & Backup
 
-Alle Benutzerdaten (Aufgaben, Finanzdaten, Tabellen, Notizen und Einstellungen) werden lokal im Browser über localStorage gespeichert. Über die Export- und Import-Schaltflächen in der Seitenleiste lassen sich alle Daten jederzeit als JSON-Backup sichern.
+Alle Benutzerdaten (Aufgaben, Finanzdaten, Tabellen, Notizen und
+Einstellungen) werden lokal im Browser über localStorage gespeichert.
+Über die Export- und Import-Buttons in der Seitenleiste lassen sich alle
+Daten jederzeit als JSON-Backup sichern.
 📄 Lizenz
 
-Lizenziert unter der MIT-Lizenz. Weitere Informationen findest du in der LICENSE-Datei.
+Lizenziert unter der MIT-Lizenz. Weitere Informationen stehen in der
+LICENSE-Datei.
 
-Erstellt von QuantumVexor1 (2026)
-Mit KI
+Erstellt von QuantumVexor1 (2026) Mit KI
